@@ -1,7 +1,7 @@
 
 # 💫 About Me:
 
-👋 Hello! Welcome to my GitHub profile. Today is 28/11/2026, and I am at: 🏢 work.
+👋 Hello! Welcome to my GitHub profile. Today is 29/11/2026, and I am at: 💤 rest.
 
 
 # 💻 Tech Stack:
