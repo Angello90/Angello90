@@ -1,7 +1,7 @@
 
 # 💫 About Me:
 
-👋 Hello! Welcome to my GitHub profile. Today is 01/01/2027, and I am on: 🌴 vacation.
+👋 Hello! Welcome to my GitHub profile. Today is 02/01/2027, and I am on: 🌴 vacation.
 
 
 # 💻 Tech Stack:
